@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+input, button {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  cursor: pointer;
+  background: black;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  opacity: 0.8;
+}

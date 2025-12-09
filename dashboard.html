@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <h2>Dashboard</h2>
+  <button onclick="logoutUser()">Logout</button>
+
+  <label>Select Date:</label>
+  <input type="date" id="selectedDate" onchange="loadActivities()">
+
+  <h3>Add Activity</h3>
+  <input type="text" id="activityName" placeholder="Activity name">
+  <input type="number" id="duration" placeholder="Minutes">
+  <button onclick="addActivity()">Add</button>
+
+  <p id="remaining"></p>
+
+  <h3>Activities</h3>
+  <ul id="activityList"></ul>
+
+  <button id="analyseBtn" onclick="analyse()">Analyse</button>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
